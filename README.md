@@ -1,4 +1,4 @@
-# Book for Forward Deployment Engineering(FDE)
+# Book for FDE
 前线部署工程师(Forward Deployed Engineer, FDE)入门手册
 
 ## 为什么要写这本书？
